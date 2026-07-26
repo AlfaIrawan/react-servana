@@ -6,7 +6,7 @@
 
 ## 🎯 Module Objective
 
-Build the **Sequoia Dashboard** as the landing page and executive overview of the entire AI lifecycle. This dashboard provides high-level visibility without operational control.
+Build the **Servana Dashboard** as the landing page and executive overview of IT service operations. This dashboard provides high-level visibility without operational control.
 
 ## 🧩 Core Principles (WAJIB)
 

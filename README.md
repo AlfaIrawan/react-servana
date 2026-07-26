@@ -2,14 +2,14 @@
 
 > Codename: Servana
 
-Servana adalah frontend IT Service Management untuk incident, change, request, rollout, dan governance operasi dengan UI/UX yang mengikuti basis Sequoia tetapi dibatasi ke domain ITSM.
+Servana adalah frontend IT Service Management untuk incident, change, request, rollout, dan governance operasi dengan UI/UX Digicorp yang dibatasi ke domain ITSM.
 
 ## Overview
 
 Servana selaras dengan dokumentasi platform di `docs/architecture/`:
 
 - `Product-Roadmap-Catalog-and-Dev-Ports.md`: Servana adalah produk ITSM dengan port dev `9296`.
-- `Platform-Capability-and-Service-Catalog.md`: Servana tidak mengambil capability AI Lifecycle milik Sequoia.
+- `Platform-Capability-and-Service-Catalog.md`: Servana tidak mengambil capability AI Lifecycle.
 - `Federated-Capability-Charter.md`: integrasi lintas platform tetap lewat service owner masing-masing, bukan duplikasi SoR.
 
 ## Product Scope
@@ -22,9 +22,9 @@ Servana selaras dengan dokumentasi platform di `docs/architecture/`:
 
 ## Guardrails
 
-- Jangan memasukkan capability AI Lifecycle, model training, atau model governance milik Sequoia.
+- Jangan memasukkan capability AI Lifecycle, model training, atau model governance.
 - Gunakan shared service yang sudah ada untuk project/workspace, todo, notification, dan registry telemetry.
-- Pertahankan UI shell, density, dan visual language dari Sequoia agar konsisten dengan suite frontend lain.
+- Pertahankan UI shell, density, dan visual language Digicorp agar konsisten dengan suite frontend lain.
 
 ## Tech Stack
 
