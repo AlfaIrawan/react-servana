@@ -1,0 +1,12 @@
+﻿{
+    "name":  "react-servana",
+    "service_id":  "frontend-servana",
+    "version":  "0.0.0",
+    "routes":  [
+                   "/"
+               ],
+    "health":  {
+                   "status":  "ready"
+               }
+}
+
